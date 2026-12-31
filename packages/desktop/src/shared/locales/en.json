@@ -90,7 +90,8 @@
     "copied": "Copied. You can send it to the author via WeChat.",
     "copyFailed": "Could not copy. Expand the problem details and copy them manually.",
     "crashed": "The interface encountered an error. Reload it or contact the author for help.",
-    "reload": "Reload"
+    "reload": "Reload",
+    "close": "Close"
   },
   "StartReport": {
     "copy": "Copy detailed log",
@@ -740,6 +741,7 @@
     "runOpenHint": "What colleagues ask it goes and does with its own skills, MCP servers, memory and Antumi’s tools, {how}.",
     "runRequired": "Choose whether this connection is locked down or open.",
     "confirmOpen": "Open this {platform} connection? What the people you let in here say drives it directly: it goes and does it with its own skills, MCP servers, memory and Antumi’s tools, the built-in browser with your logins among them, {how}.",
+    "confirmOpenGroups": "Open this {platform} connection to everyone in its groups? Whatever anyone in the groups you listed says, including people who join later, drives it directly: it works with its own skills, MCP servers, memory and Antumi’s tools (including the built-in browser, signed in as you), {how}.",
     "openConfirm": "Open",
     "openTimeout": "Longest run when open",
     "openTimeoutFollow": "Same as the answer limit",
@@ -873,6 +875,9 @@
     "followUpsScope": "Enable the sensitive scope {scope} (read all group messages) in the developer console; it needs an admin's approval, then publish a new version.",
     "followUpsChip": "No mention in threads",
     "allowDirect": "Let those members ask in direct messages",
+    "allowGroupMembers": "Let anyone in an allowed group ask",
+    "allowGroupMembersHint": "Anyone in the groups listed above, including people who join later, can mention the bot and ask without being listed. Direct messages still need the member listed.",
+    "groupMembersChip": "Group members may ask",
     "step5": "Limits",
     "dailyPerUser": "Per person a day",
     "dailyTotal": "Total a day",
