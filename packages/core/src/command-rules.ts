@@ -47,7 +47,7 @@ const FALLBACK_SUBCOMMAND_RUNNERS = new Set(['pnpm', 'yarn', 'bun'])
 const FALLBACK_DANGEROUS = new Set([
   'rm', 'rmdir', 'sudo', 'su', 'doas', 'pkexec', 'dd', 'mkfs', 'shred',
   'chmod', 'chown', 'chgrp', 'curl', 'wget', 'ssh', 'scp', 'sftp', 'rsync', 'nc', 'ncat',
-  'kill', 'killall', 'pkill', 'eval', 'exec', 'env', 'cross-env', 'dotenv', 'xargs',
+  'kill', 'killall', 'pkill', 'eval', 'exec', 'env', 'cross-env', 'cross-env-shell', 'dotenv', 'dotenvx', 'xargs',
   'timeout', 'gtimeout', 'nice', 'gnice', 'nohup', 'gnohup', 'setsid', 'stdbuf', 'gstdbuf', 'busybox', 'flock',
   'sh', 'bash', 'zsh', 'fish', 'dash', 'ash', 'ksh', 'csh', 'tcsh', 'pwsh', 'powershell', 'cmd', 'wsl'
 ])
@@ -57,7 +57,7 @@ const NEVER = new Set([
   'curl', 'wget', 'ssh', 'scp', 'sftp', 'rsync', 'nc', 'ncat', 'telnet',
   'kill', 'killall', 'pkill', 'launchctl', 'shutdown', 'reboot', 'halt',
   'eval', 'exec', 'source', '.', 'command', 'builtin', 'trap', 'coproc',
-  'xargs', 'parallel', 'env', 'genv', 'cross-env', 'dotenv', 'nohup', 'gnohup', 'time', 'gtime', 'watch',
+  'xargs', 'parallel', 'env', 'genv', 'cross-env', 'cross-env-shell', 'dotenv', 'dotenvx', 'nohup', 'gnohup', 'time', 'gtime', 'watch',
   'timeout', 'gtimeout', 'nice', 'gnice', 'stdbuf', 'gstdbuf', 'unbuffer', 'setsid',
   'ionice', 'chrt', 'taskset', 'numactl', 'setarch', 'caffeinate', 'flock', 'chroot', 'unshare',
   'systemd-run', 'busybox', 'script', 'strace', 'ltrace', 'truss', 'osascript', 'open',

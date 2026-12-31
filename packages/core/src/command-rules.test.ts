@@ -110,6 +110,8 @@ describe('commandPrefixes', () => {
       'npx cross-env A=1 rm -rf build',
       'npx dotenv -- rm -rf build',
       'pnpm cross-env A=1 rm -rf build',
+      'npx cross-env-shell "rm -rf build"',
+      'pnpm dotenvx run -- rm -rf build',
       'timeout 10 pytest',
       'gtimeout 10 pytest',
       'nice -n 10 make',
